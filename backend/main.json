@@ -1,0 +1,305 @@
+{
+  "menus": [
+    {
+      "id": 1,
+      "name": "Smash Burger Menu",
+      "price": 64,
+      "description": "2 VH fraîches, 2 cheddar, cornichon, salade, tomate, sauce maison + frites et boisson.",
+      "img": "../imgs/Menus/SmashBurgerMenu.png"
+    },
+    {
+      "id": 2,
+      "name": "Wrapster Menu",
+      "price": 58,
+      "description": "2 tenders, tortilla, salade, tomate, cheddar, mayonnaise, sauce au choix (Honey Mustard ou Algérienne) + frites et boisson.",
+      "img": "../imgs/Menus/WrapsterMenu.png"
+    },
+    {
+      "id": 3,
+      "name": "Crunch Burger Menu",
+      "price": 58,
+      "description": "Poulet pané, cheddar, salade, tomate, oignon crispy, sauce au choix (BBQ, Algérienne ou Biggy) + frites et boisson.",
+      "img": "../imgs/Menus/CrunchBurgerMenu.png"
+    },
+    {
+      "id": 4,
+      "name": "Crunch Sub Menu",
+      "price": 58,
+      "description": "2 tenders, cheddar, salade, tomate, sauce au choix (Biggy ou Algérienne) + frites et boisson.",
+      "img": "../imgs/Menus/CrunchSubMenu.png"
+    },
+    {
+      "id": 5,
+      "name": "Crunch Roll Menu",
+      "price": 56,
+      "description": "",
+      "img": "../imgs/Menus/CrunchRollMenu.png"
+    },
+    {
+      "id": 6,
+      "name": "Crunch Tacos Menu",
+      "price": 56,
+      "description": "",
+      "img": "../imgs/Menus/CrunchTacosMenu.png"
+    }
+  ],
+  "crunch_smash": [
+    {
+      "id": 7,
+      "name": "Smash Burger Seul",
+      "price": 49,
+      "description": "2 VH fraîches, 2 cheddar, cornichon, salade, tomate, sauce maison.",
+      "img": "../imgs/CrunchSmash/SmashBurgerSeul.png"
+    },
+    {
+      "id": 8,
+      "name": "Crunch Sub Seul",
+      "price": 43,
+      "description": "2 tenders, cheddar, salade, tomate, sauce au choix (Biggy ou Algérienne).",
+      "img": "../imgs/CrunchSmash/CrunchSubSeul.png"
+    },
+    {
+      "id": 9,
+      "name": "Wrapster Seul",
+      "price": 43,
+      "description": "2 tenders, tortilla, salade, tomate, cheddar, mayonnaise, sauce au choix (Honey Mustard ou Algérienne).",
+      "img": "../imgs/CrunchSmash/WrapsterSeul.png"
+    },
+    {
+      "id": 10,
+      "name": "Crunch Burger",
+      "price": 43,
+      "description": "Poulet pané, cheddar, salade, tomate, oignon crispy, sauce au choix (BBQ, Algérienne ou Biggy).",
+      "img": "../imgs/CrunchSmash/CrunchBurger.png"
+    },
+    {
+      "id": 11,
+      "name": "Crunch Tacos Seul",
+      "price": 41,
+      "description": "Poulet crispy, sauce fromagère, frites, cheddar, sauce au choix.",
+      "img": "../imgs/CrunchSmash/CruncThacosSeul.webp"
+    },
+    {
+      "id": 12,
+      "name": "Crunch Roll",
+      "price": 41,
+      "description": "",
+      "img": "../imgs/CrunchSmash/CrunchRoll.png"
+    }
+  ],
+  "crusty_bowl": [
+    {
+      "id": 13,
+      "name": "Crusty Bowl Frite",
+      "price": 45,
+      "description": "",
+      "img": "../imgs/Bowls/CrustyBowlFrite.webp"
+    },
+    {
+      "id": 14,
+      "name": "Crusty Bowl Riz",
+      "price": 45,
+      "description": "Riz, tenders, oignons crispy, sauce spécial, persil, sauce au choix.",
+      "img": "../imgs/Bowls/CrustyBowlRiz.webp"
+    }
+  ],
+  "boxes": [
+    {
+      "id": 15,
+      "name": "Duo Tenders Box",
+      "price": 99,
+      "description": "8 pièces + 2 frites + 2 pains + 4 sauces.",
+      "img": "../imgs/Boxes/DuoTendersBox.webp"
+    },
+    {
+      "id": 16,
+      "name": "Duo Mixte Box",
+      "price": 96,
+      "description": "8 wings + 4 tenders + 2 frites + 2 pains + 4 sauces.",
+      "img": "../imgs/Boxes/DuoMixteBox.webp"
+    },
+    {
+      "id": 17,
+      "name": "Duo Wings Box",
+      "price": 89,
+      "description": "14 pièces + 2 frites + 2 pains + 4 sauces.",
+      "img": "../imgs/Boxes/DuoWingsBox.png"
+    },
+    {
+      "id": 18,
+      "name": "Tenders Box",
+      "price": 54,
+      "description": "4 pièces tenders + frites + pain + 2 sauces.",
+      "img": "../imgs/Boxes/TendersBox.png"
+    },
+    {
+      "id": 19,
+      "name": "Mixte Box",
+      "price": 52,
+      "description": "4 wings + 2 tenders + frites + pain + 2 sauces.",
+      "img": "../imgs/Boxes/MixteBox.png"
+    },
+    {
+      "id": 20,
+      "name": "Wings Box",
+      "price": 50,
+      "description": "8 pièces + frites + pain + 2 sauces.",
+      "img": "../imgs/Boxes/WingsBox.png"
+    }
+  ],
+  "mini-bites": [
+    {
+      "id": 21,
+      "name": "Mini Wrapster",
+      "price": 22,
+      "description": "1 tender, tortilla, salade, tomate, cheddar, mayonnaise.",
+      "img": "../imgs/MiniBites/MiniWrapster.png"
+    },
+    {
+      "id": 22,
+      "name": "Frite + Boisson 25cl",
+      "price": 17,
+      "description": "Frite + boisson 25 cl.",
+      "img": "../imgs/MiniBites/FriteBoisson25cl.png"
+    },
+    {
+      "id": 23,
+      "name": "Tenders",
+      "price": 12,
+      "description": "1 pièce de tenders.",
+      "img": "../imgs/MiniBites/Tenders.png"
+    },
+    {
+      "id": 24,
+      "name": "Frites",
+      "price": 10,
+      "description": "",
+      "img": "../imgs/MiniBites/Frites.png"
+    },
+    {
+      "id": 25,
+      "name": "Wings",
+      "price": 8,
+      "description": "1 pièce de wing.",
+      "img": "../imgs/MiniBites/Wings.png"
+    },
+    {
+      "id": 26,
+      "name": "Pain",
+      "price": 2,
+      "description": "",
+      "img": "../imgs/MiniBites/Pain.png"
+    }
+  ],
+  "salades": [
+    {
+      "id": 27,
+      "name": "Salade Chicken Pâtes",
+      "price": 39,
+      "description": "",
+      "img": "../imgs/Salades/SaladeChickenPates.png"
+    },
+    {
+      "id": 28,
+      "name": "Salade Chicken",
+      "price": 39,
+      "description": "Laitue, tomate cerise, jambon, fromage rouge, maïs, olive noire, poulet crispy.",
+      "img": "../imgs/Salades/SaladeChicken.png"
+    }
+  ],
+  "boissons": [
+    {
+      "id": 29,
+      "name": "Coca Canette 25 cl",
+      "price": 10,
+      "description": "",
+      "img": "../imgs/Boissons/CocaCanette25cl.png"
+    },
+    {
+      "id": 30,
+      "name": "Hawai Tropical Canette",
+      "price": 10,
+      "description": "",
+      "img": "../imgs/Boissons/HawaiTropicalCanette.png"
+    },
+    {
+      "id": 31,
+      "name": "Hawai Ananas Canette",
+      "price": 10,
+      "description": "",
+      "img": "../imgs/Boissons/HawaiAnanasCanette.png"
+    },
+    {
+      "id": 32,
+      "name": "Fanta Canette",
+      "price": 10,
+      "description": "",
+      "img": "../imgs/Boissons/FantaCanette.png"
+    },
+    {
+      "id": 33,
+      "name": "Fanta Citron Canette",
+      "price": 10,
+      "description": "",
+      "img": "../imgs/Boissons/FantaCitronCanette.png"
+    },
+    {
+      "id": 34,
+      "name": "Coca 0 Canette",
+      "price": 10,
+      "description": "",
+      "img": "../imgs/Boissons/CocaZeroCanette.png"
+    },
+    {
+      "id": 35,
+      "name": "Poms Canette",
+      "price": 10,
+      "description": "",
+      "img": "../imgs/Boissons/PomsCanette.png"
+    },
+    {
+      "id": 36,
+      "name": "Sprite Canette",
+      "price": 10,
+      "description": "",
+      "img": "../imgs/Boissons/SpriteCanette.png"
+    },
+    {
+      "id": 37,
+      "name": "Eau 50 cl",
+      "price": 8,
+      "description": "",
+      "img": "../imgs/Boissons/Eau50cl.png"
+    }
+  ],
+  "sauces": [
+    {
+      "id": 38,
+      "name": "Sauce Biggy",
+      "price": 3,
+      "description": "",
+      "img": "../imgs/Sauces/SauceBiggy.png"
+    },
+    {
+      "id": 39,
+      "name": "Sauce Algérienne",
+      "price": 3,
+      "description": "",
+      "img": "../imgs/Sauces/SauceAlgerienne.png"
+    },
+    {
+      "id": 40,
+      "name": "Sauce Barbecue",
+      "price": 3,
+      "description": "",
+      "img": "../imgs/Sauces/SauceBarbecue.png"
+    },
+    {
+      "id": 41,
+      "name": "Sauce Honey Mustard",
+      "price": 3,
+      "description": "",
+      "img": "../imgs/Sauces/SauceHoneyMustard.png"
+    }
+  ]
+}

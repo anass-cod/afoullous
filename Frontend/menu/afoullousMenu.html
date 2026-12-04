@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <title>Menu</title>
+</head>
+
+<body>
+
+<div id="error-alert" class="alert-error">
+    <span class="error-icon">!</span>
+
+    <div class="error-content">
+        <strong>Erreur !</strong>
+        <p>Une erreur est survenue. Veuillez réessayer.</p>
+    </div>
+
+    <button onclick="closeAlert()" class="closeE">&times;</button>
+</div>
+
+<div class="alert-success" id="successAlert">
+    <div class="success-icon">✓</div>
+
+    <div class="success-content">
+        <strong>Succès !</strong>
+        <p>Le produit a été ajouté au panier avec succès.</p>
+    </div>
+
+</div>
+
+
+
+    <header>
+        <div class="logo">
+            <img src="../imgs/Logo.png" alt="Logo">
+            <h2>AFOULLOUS</h2>
+        </div>
+        <button onclick="window.location.href='../panier/panier.html'">
+            <i class="fa-solid fa-cart-shopping"></i> Panier
+        </button>
+    </header>
+    <main>
+        <div id="categories" class="categories">
+        </div>
+        <div id="items" class="items">
+            
+        </div>
+    </main>
+    <script src="./script.js"></script>
+</body>
+
+</html>

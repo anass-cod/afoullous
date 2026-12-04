@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./panier.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Panier</title>
+</head>
+
+<body>
+
+    <div class="alert-empty" id="emptyAlert">
+        <div class="alert-icon">!</div>
+
+        <div class="alert-content">
+            <strong>Panier vide !</strong>
+            <p>Votre panier est vide. Ajoutez des produits pour confirmer votre commande.</p>
+        </div>
+
+        <button class="alert-close" onclick="closeEmptyAlert()">&times;</button>
+    </div>
+    <div id="error-alert" class="alert-error">
+    <span class="error-icon">!</span>
+
+    <div class="error-content">
+        <strong>Erreur !</strong>
+        <p>Une erreur est survenue. Veuillez réessayer.</p>
+    </div>
+
+    <button onclick="closeAlert()" class="close">&times;</button>
+</div>
+
+    <header>
+        <button onclick="window.location.href='../menu/afoullousMenu.html'">
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <h1>Panier</h1>
+    </header>
+    <div class="container">
+        <div class="table-container" id="table-container">
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Image</th>
+                        <th>Produit</th>
+                        <th>Prix</th>
+                        <th>Quantité</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody id="table">
+                    <!-- Les lignes du tableau seront ajoutées dynamiquement -->
+                </tbody>
+            </table>
+        </div>
+        <div class="footer">
+            <div class="total">
+                <span>Total:</span>
+                <span id="total-price">0.00DH</span>
+            </div>
+            <button onclick="ShowConfirme()" id="checkout-button">Confirmer</button>
+        </div>
+    </div>
+    <div class="confirme-container" id="confirme-container">
+        <div class="confirme-box">
+            <h2>Confirmer la commande</h2>
+            <p>Êtes-vous sûr de vouloir confirmer la commande ?</p>
+            <div id="CMDS" class="CMDS">
+            </div>
+            <div class="totalConfirm">
+                <span>Total:</span>
+                <span id="confirm-total">0.00DH</span>
+            </div>
+            <div class="buttons">
+                <button onclick="confirmOrder()" class="Oui" id="confirm-button">Oui</button>
+                <button onclick="cancelOrder()" class="Non" id="cancel-button">Non</button>
+            </div>
+        </div>
+    </div>
+    <script src="./panier.js"></script>
+</body>
+
+</html>

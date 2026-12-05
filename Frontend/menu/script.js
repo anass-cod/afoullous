@@ -15,6 +15,8 @@ async function start() {
     if (data != "Error") {
         read(data)
         createCategories(data)
+    } else {
+         document.getElementById("error-alert").classList.add("show") 
     }
 
 }
@@ -48,6 +50,8 @@ async function read(data) {
                 `
             }
         }
+    } else {
+         document.getElementById("error-alert").classList.add("show") 
     }
 }
 async function filterItems(category) {
